@@ -1,0 +1,45 @@
+# Christmas Party 2026 — Handoff
+
+Use this file to continue the project from **any** Claude account.
+In a new session, write: *"Basahin mo ang christmas-party-2026/HANDOFF.md at ituloy natin."*
+
+_Last updated: Dec 17, 2026, 10:20 PM Manila_
+
+## What it is
+One overnight Christmas party for **Regal Spritz + Llamas Accounting** with 20–25 guests.
+The venue will be a nature resort in Laguna, Rizal, Cavite or Batangas.
+
+## Where things live
+| Thing | Where | Who can edit |
+|---|---|---|
+| Party page (vote, tasks, plan) | https://claude.ai/artifact/6Mhpf9CfFKvE7b13rBQach (public) | **kristinsumiran account only** |
+| Copy of the page | `christmas-party-2026/page/` in this repo | any account |
+| Party card for RS staff | RS OS Home, plus `os.regalspritz.com/party/card.html` | Mac / RS OS repo |
+
+The page's live data (dates, votes, tasks) is stored inside the kristinsumiran artifact.
+Another account can only **view** it. To edit it from another account, publish the copy from `page/` as a new artifact. That new artifact starts with no votes.
+
+## Status as of Dec 17
+- **Date options** (check-in, check-out the next morning): Dec 26 (Sat), Dec 27 (Sun), Dec 29 (Tue, usually cheaper)
+- **Votes:** 0 so far. Regal Spritz votes in RS OS, and Llamas votes on the party card.
+- **Plan:** potluck food; rented van or coaster; games, raffle, karaoke, awards
+- **Program:** Afternoon check-in → Evening dinner, games, raffle, awards → Late-night karaoke → Morning breakfast and check-out
+
+## Prep checklist (0 of 7 done)
+- [ ] Vote on the date and lock it in — Everyone
+- [ ] Confirm final headcount per company — each company rep
+- [ ] Choose and book the venue, then pay the deposit — K
+- [ ] Get van or coaster quotes and set pickup points
+- [ ] Assign potluck: mains, rice, dessert, drinks
+- [ ] Buy raffle prizes and awards
+- [ ] Plan games and pick a program host
+
+## Next steps (suggested)
+1. Collect the votes and lock in the date. Dec 26 is only 9 days away, so decide soon.
+2. Make a venue shortlist that fits 20–25 people overnight on the winning date.
+3. Get van or coaster quotes.
+4. Write the potluck assignment list.
+
+## Account-switching notes
+- Each Claude account has its own artifacts, sessions, memory and connectors. Only GitHub and the files on the Mac are shared.
+- Always update this file before you run out of usage.
