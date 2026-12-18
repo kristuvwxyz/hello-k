@@ -40,6 +40,18 @@ Another account can only **view** it. To edit it from another account, publish t
 3. Get van or coaster quotes.
 4. Write the potluck assignment list.
 
+## Venue leads (from a web search on Dec 18, not yet confirmed; ask for holiday rates)
+| Resort | Area | Size and rate seen | Link |
+|---|---|---|---|
+| TA Faytaren | Batangas City | whole resort, up to 25 pax, ₱20,000 (2 PM to 12 NN) | https://faytarenresorts.com/t-a-faytaren-events-place-rental/ |
+| Avea Tagaytay | Tagaytay | 20–35 pax, ₱20,000 weekday promo until Dec 31; weekends cost more | https://aveatagaytay.com/ |
+| Al Fresco Springs | Los Baños, Laguna | ₱16,500 up to 20 pax; ₱26,000 up to 25 pax (Toscana) | https://alfrescosprings.com/rates |
+| Casa Tropica | Pansol, Laguna | 21–25 pax package, about ₱36,000 (older rate) | https://www.casatropica.com/rates |
+| Eight Chico | Taytay, Rizal | ₱17k weekday / ₱18k weekend for 15 pax, plus ₱500 per extra head (about ₱22–23k for 25) | https://airbnb.com/h/eightchicoresort |
+| Mi Terraza | Antipolo, Rizal | fits 25–30, no price shown; message the host | https://www.airbnb.com/rooms/563738114995874449 |
+
+Next step: message the top 2–3 with the voted date and 25 pax, and get the quote in writing.
+
 ## Account-switching notes
 - Each Claude account has its own artifacts, sessions, memory and connectors. Only GitHub and the files on the Mac are shared.
 - Always update this file before you run out of usage.
